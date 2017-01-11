@@ -28,4 +28,4 @@ It provides basic task list features like adding a new task, checking it off, an
 [tech]: https://github.com/deshmukhmayur/django-todo/wiki/Technologies
 [contr]: https://github.com/deshmukhmayur/django-todo/wiki/Contributing
 [cont]: https://github.com/deshmukhmayur/django-todo/wiki/Contact
-[lic]: https://github.com/deshmukhmayur/django-todo/wiki/License
+[lic]: https://github.com/deshmukhmayur/django-todo/blob/master/LICENSE
