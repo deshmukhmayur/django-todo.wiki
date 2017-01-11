@@ -13,7 +13,7 @@ As this is a Django app, you will need a few things pre-installed and pre-config
 
 Before you install this app, you need to make sure that you have Python installed on your system, particularly Python 3.5+.
 
-To install Python, go to https://www.python.org/downloads/ to download the latest version of Python.
+To install Python, go to the [Official Python Website][python] to download the latest version of Python.
 
 #### Step 2.
 
@@ -94,3 +94,8 @@ $ django-admin runserver
 ```
 
 You can view the todo via the link `http://127.0.0.1:8000/todo/`
+
+
+
+[python]: https://www.python.org/downloads/
+[PPUGD]: https://packaging.python.org/installing/#install-pip-setuptools-and-wheel
