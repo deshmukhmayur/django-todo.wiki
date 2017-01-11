@@ -1,2 +1,0 @@
-The web app provides a simple easy to use interface for a todo list. New items can be added using the input textbox at the top, and the completed items can be checked off using the checkbox to the left of each item in the list.
-To delete an item from the list, just hover over the item, and click on the (x) to the right of the item.
