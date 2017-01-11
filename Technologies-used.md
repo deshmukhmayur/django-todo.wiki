@@ -1,3 +1,0 @@
-- **Backend**: Python Django Framework 1.10.4
-- **Frontend**: AngularJS 1.6
-- **Database**: PostgreSQL or SQLite (Other Database engines, like MySQL, MongoDB, etc. can also be used)
