@@ -19,7 +19,7 @@ It provides basic task list features like adding a new task, checking it off, an
 7. [License][lic]
 
 
-[intro]: https://github.com/deshmukhmayur/django-todo/wiki/Introduction
+[intro]: https://github.com/deshmukhmayur/django-todo/wiki/Home
 [usage]: https://github.com/deshmukhmayur/django-todo/wiki/Usage
 [inst]: https://github.com/deshmukhmayur/django-todo/wiki/Installation
 [req]: https://github.com/deshmukhmayur/django-todo/wiki/Installation#requirements
